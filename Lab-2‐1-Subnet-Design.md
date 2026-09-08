@@ -9,13 +9,13 @@ Global configuration mode is entered through the command configure terminal or c
 >     vlan 100
 >     name FacStaff
 
-Commands to add a Vlan to a Specific Port
+## Commands to add a Vlan to a Specific Port
 >     en 
 >     config t
 >     interface FastEthernet0/4
 >     switchport access vlan 100
 
-Commands to Switch to Trunk Mode and Add Vlans
+## Commands to Switch to Trunk Mode and Add Vlans
 >     en
 >     config t
 >     interface FastEthernet0/1
