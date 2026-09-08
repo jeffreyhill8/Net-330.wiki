@@ -1,3 +1,6 @@
+## Lab 2-1 Subnet Design 
+The Lab was pretty straight forward as a whole, I just had to assign Vlans to each system, set IP addresses and make sure all systems were connected correctly to the right VLANS with Trunk and Access ports all created correctly. Throughout this lab I never really ran into any persistent issues. 
+
 ## Different Modes on a Cisco Switch/Router
 Typing Enable or in short en in a switch or router switches your device from user mode into privileged execution mode. This grants you permissions to run much deeper diagnostic commands as well as enter global configuration mode in your device. 
 
