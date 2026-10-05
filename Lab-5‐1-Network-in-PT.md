@@ -9,35 +9,35 @@
 
 ## Creating and Configuring vlans on switches - 
 
-> en 
-> config t
-> vlan (Number you are assigning to vlan)
-> name (Name of Vlan) 
-> no shutdown 
+>     en 
+>     config t
+>     vlan (Number you are assigning to vlan)
+>     name (Name of Vlan) 
+>     no shutdown 
 
 ## Enabling Routing and Assigning IP addresses to created Vlans
 
-> en
-> config t
-> ip routing
-> interface (What vlan interface you want to change eg. vlan 1)
-> ip address (Vlan Ipaddress) (Vlan Subnet mask) 
-> no shutdown
+>     en
+>     config t
+>     ip routing
+>     interface (What vlan interface you want to change eg. vlan 1)
+>     ip address (Vlan Ipaddress) (Vlan Subnet mask) 
+>     no shutdown
 
 ## Changing ports to trunk / access
 
-> en
-> config t
-> interface (Interface you want to change eg. gigabitEthernet 1/0/1)
-> Description (Description of where this port is going)
-> switchport mode trunk (Use access instead of trunk depending on goals)
+>     en
+>     config t
+>     interface (Interface you want to change eg. gigabitEthernet 1/0/1)
+>     Description (Description of where this port is going)
+>     switchport mode trunk (Use access instead of trunk depending on goals)
 
 ## Assigning IP helper Addresses 
 
-> en
-> config t 
-> interface (vlan you want to assign a helper address to)
-> ip helper-address (IP of DHCP server) 
+>     en
+>     config t 
+>     interface (vlan you want to assign a helper address to)
+>     ip helper-address (IP of DHCP server) 
 
 ## Making DHCP Pools 
 
