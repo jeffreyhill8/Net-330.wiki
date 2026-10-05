@@ -47,3 +47,13 @@
 | Clinic | 10.20.2.1 | 10.20.0.2 | 10.20.2.11 | 255.255.254.0 | 496 |
 | Visitor | 10.20.4.1 | 10.20.0.2 | 10.20.4.11 | 255.255.254.0 | 496 |
 | Office | 10.20.6.1 | 10.20.0.2 | 10.20.6.11 | 255.255.254.0 | 496 |
+
+## Setting DNS Records 
+
+>    Services -> DNS -> Turn "On"
+>    Enter the name you want to give the record next to name with the type A record 
+>    Click Add 
+
+## How did the lab go? 
+
+As a whole the lab went very well, this was the first lab I have done where I really did not need to troubleshoot anything. At the start I was slightly confused on what actual systems I needed in place, how many computers / servers I needed and what should be connected to which but once I got that all situated all that had to be done was configurations and its really just the same as every other lab we've done except now we had DNS which was very simple to setup over all. 
