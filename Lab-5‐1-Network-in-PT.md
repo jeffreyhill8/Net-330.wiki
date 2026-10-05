@@ -50,9 +50,9 @@
 
 ## Setting DNS Records 
 
->    Services -> DNS -> Turn "On"
->    Enter the name you want to give the record next to name with the type A record 
->    Click Add 
+>     Services -> DNS -> Turn "On"
+>     Enter the name you want to give the record next to name with the type A record 
+>     Click Add 
 
 ## How did the lab go? 
 
