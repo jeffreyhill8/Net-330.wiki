@@ -39,7 +39,7 @@
 > interface (vlan you want to assign a helper address to)
 > ip helper-address (IP of DHCP server) 
 
-# Making DHCP Pools 
+## Making DHCP Pools 
 
 | Pool Name | Default Gateway | DNS | Start IP | Mask | Max Users | 
 | --- | --- | --- | --- | --- | --- | --- |
