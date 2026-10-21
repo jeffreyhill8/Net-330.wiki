@@ -43,11 +43,11 @@
 
 ## Create an access list of internal IPs allowed to use the pool 
 
-> Access-list (Access-List Number eg. 1) permit (IP LAN that needs Internet Access) (Inverse of LANs subnet mask eg. 0.0.0.255 for /24)
+>     Access-list (Access-List Number eg. 1) permit (IP LAN that needs Internet Access) (Inverse of LANs subnet mask eg. 0.0.0.255 for /24)
 
 ## Tie access list and pool together with overload 
 
-> ip nat sourse list (Same Access-List number you used when creating access list) pool (Pool Name) overload
+>     ip nat sourse list (Same Access-List number you used when creating access list) pool (Pool Name) overload
 
 ## Lab 6.2 Example of Above Commands
 
